@@ -5,7 +5,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(({ command }) => {
   return {
-    base: '/portfolio',
+    base: command === 'build' ? '/portfolio/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
