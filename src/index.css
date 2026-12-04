@@ -1,0 +1,256 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --color-maroon: #8E0A2B;
+    --color-maroon-bright: #B8133E;
+    --color-maroon-coral: #FF3366;
+    --color-maroon-soft: #FFF0F3;
+    --color-duo-blue: #1CB0F6;
+    --color-duo-yellow: #FFC800;
+    --color-duo-green: #58CC02;
+    --color-duo-red: #FF4B4B;
+    --color-duo-bg: #FAF8F5;
+  }
+
+  *,
+  *::before,
+  *::after,
+  html,
+  body,
+  input,
+  button,
+  textarea,
+  select,
+  code,
+  pre {
+    font-family: 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    color: #1E1B18;
+    background-color: #F3EFEA;
+  }
+
+  html.dark body {
+    color: #ffffff;
+    background-color: #000000;
+  }
+
+  ::selection {
+    background-color: #B8133E;
+    color: #ffffff;
+  }
+}
+
+/* Bright Gradient Card Classes for Grass Backdrop */
+.card-bright-warm {
+  background: linear-gradient(145deg, #FFF8F3 0%, #FFE9DE 50%, #FFDAC9 100%);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.card-bright-peach {
+  background: linear-gradient(145deg, #FFF5F7 0%, #FFE3EA 50%, #FFCCD8 100%);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.card-bright-sun {
+  background: linear-gradient(145deg, #FFFDF5 0%, #FFF8DE 50%, #FFEDB8 100%);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.card-bright-sky {
+  background: linear-gradient(145deg, #F0F9FF 0%, #E0F2FE 50%, #BAE6FD 100%);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.card-bright-lilac {
+  background: linear-gradient(145deg, #FAF5FF 0%, #F3E8FF 50%, #E9D5FF 100%);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.card-bright-amber {
+  background: linear-gradient(145deg, #FFFBEB 0%, #FEF3C7 50%, #FDE68A 100%);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.card-bright-coral {
+  background: linear-gradient(145deg, #FFF1F2 0%, #FFE4E6 50%, #FECDD3 100%);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.card-bright-nav {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, #FFF8F3 50%, #FFEFE8 100%);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card-bright-sun,
+.card-bright-warm,
+.card-bright-lilac,
+.card-bright-sky,
+.card-bright-nav {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3EFEA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8D0C5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8133E;
+}
+
+.font-mono-code {
+  font-family: 'Nunito', system-ui, sans-serif !important;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+/* Sticker & Tactile Button Classes (Bright & Playful Duolingo Aesthetic) */
+.btn-sticker {
+  border: 3px solid #FFFFFF;
+  border-radius: 1.25rem;
+  font-weight: 800;
+  box-shadow: 0 6px 18px rgba(184, 19, 62, 0.15), 0 2px 4px rgba(0, 0, 0, 0.04);
+  transition: all 0.12s cubic-bezier(0.2, 0.8, 0.4, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-sticker:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 22px rgba(184, 19, 62, 0.22), 0 3px 6px rgba(0, 0, 0, 0.06);
+}
+
+.btn-sticker:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 2px 6px rgba(184, 19, 62, 0.14);
+}
+
+/* Bright Luminous Maroon & Coral Gradient (No Dark Muddy Shades) */
+.btn-sticker-maroon {
+  background: linear-gradient(135deg, #FF6B4A 0%, #FF3366 35%, #C21345 75%, #8E0A2B 100%);
+  color: #FFFFFF;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Bright Electric Blue Gradient */
+.btn-sticker-blue {
+  background: linear-gradient(135deg, #6BE0FF 0%, #1CB0F6 50%, #0890E0 100%);
+  color: #FFFFFF;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+/* Bright Sunny Yellow Gradient */
+.btn-sticker-yellow {
+  background: linear-gradient(135deg, #FFF176 0%, #FFC800 60%, #FFA000 100%);
+  color: #4A3B00;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+/* Bright Duolingo Green Gradient */
+.btn-sticker-green {
+  background: linear-gradient(135deg, #79E71F 0%, #58CC02 55%, #46A302 100%);
+  color: #FFFFFF;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+.btn-sticker-white {
+  background: #FFFFFF;
+  color: #3C3C3C;
+  border: 3px solid #EBE6DF;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.btn-sticker-white:hover {
+  border-color: #B8133E;
+  color: #8E0A2B;
+}
+
+.card-sticker {
+  background: linear-gradient(145deg, #FFFFFF 0%, #FFF9F3 50%, #FFEFE6 100%);
+  border: 3px solid #FFFFFF;
+  border-radius: 1.75rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Wiggle animation */
+@keyframes sticker-float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-sticker-float {
+  animation: sticker-float 3s ease-in-out infinite;
+}
+
+/* Nav Text Link: Text-only navigation with smooth left-to-right underline & color reveal */
+.nav-text-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  font-weight: 800;
+  color: #4A443E;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 4px 2px;
+  transition: color 0.25s ease;
+}
+
+.nav-text-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 2.5px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #8E0A2B 0%, #B8133E 50%, #FF3366 100%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.nav-text-link:hover,
+.nav-text-link.active {
+  color: #8E0A2B;
+}
+
+.nav-text-link:hover::after,
+.nav-text-link.active::after {
+  transform: scaleX(1);
+}
